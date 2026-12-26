@@ -1,5 +1,9 @@
-## Hi there 👋
 
+# Hi, I'm Nishant 👋
+First-year CSE student at KIIT.
+- Learning: HTML, CSS, JavaScript and C++
+- Interested in: Web development and AI/ML
+- Goal: Build projects and join hackathons
 <!--
 **nishantmedhi444/nishantmedhi444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
